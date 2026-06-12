@@ -1,0 +1,37 @@
+{
+  "name": "chunklet",
+  "version": "0.1.0",
+  "description": "Zero-dependency, markdown- and code-aware text chunker for RAG and LLM context windows. Token budgets, overlap, and heading breadcrumbs.",
+  "type": "module",
+  "main": "index.js",
+  "bin": {
+    "chunklet": "src/cli.js"
+  },
+  "exports": {
+    ".": "./index.js"
+  },
+  "files": [
+    "index.js",
+    "src/"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "rag",
+    "chunking",
+    "text-splitter",
+    "markdown",
+    "llm",
+    "embeddings",
+    "tokens",
+    "context-window",
+    "ai",
+    "retrieval"
+  ],
+  "author": "Ayubjon",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
