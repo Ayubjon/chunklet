@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="500" viewBox="0 0 760 500" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+  <rect width="760" height="500" rx="12" fill="#0d1117"/>
+  <rect width="760" height="40" rx="12" fill="#161b22"/>
+  <rect y="28" width="760" height="12" fill="#161b22"/>
+  <circle cx="24" cy="20" r="6" fill="#ff5f56"/>
+  <circle cx="44" cy="20" r="6" fill="#ffbd2e"/>
+  <circle cx="64" cy="20" r="6" fill="#27c93f"/>
+  <text x="380" y="25" fill="#8b949e" font-size="13" text-anchor="middle">chunklet — markdown-aware RAG chunker</text>
+
+  <text font-size="13.5" xml:space="preserve">
+    <tspan x="22" y="72" fill="#27c93f">$ </tspan><tspan fill="#e6edf3">chunklet guide.md </tspan><tspan fill="#79c0ff">-m</tspan><tspan fill="#e6edf3"> 60 </tspan><tspan fill="#79c0ff">-o</tspan><tspan fill="#e6edf3"> 10 </tspan><tspan fill="#79c0ff">--stats -f</tspan><tspan fill="#e6edf3"> text</tspan>
+
+    <tspan x="22" y="104" fill="#8b949e">── chunk 0 · </tspan><tspan fill="#ffbd2e">18 tokens</tspan><tspan fill="#8b949e"> · text · </tspan><tspan fill="#7ee787">chunklet Guide</tspan>
+    <tspan x="22" y="124" fill="#e6edf3"># chunklet Guide</tspan>
+    <tspan x="22" y="144" fill="#e6edf3">chunklet splits documents into retrieval-ready chunks.</tspan>
+
+    <tspan x="22" y="176" fill="#8b949e">── chunk 1 · </tspan><tspan fill="#ffbd2e">33 tokens</tspan><tspan fill="#8b949e"> · text · </tspan><tspan fill="#7ee787">chunklet Guide › Installation</tspan>
+    <tspan x="22" y="196" fill="#6e7681">documents into retrieval-ready chunks.</tspan><tspan fill="#484f58">  ← overlap</tspan>
+    <tspan x="22" y="216" fill="#e6edf3">## Installation</tspan>
+    <tspan x="22" y="236" fill="#e6edf3">Install with npm, or just run it with npx. No deps.</tspan>
+
+    <tspan x="22" y="268" fill="#8b949e">── chunk 2 · </tspan><tspan fill="#ffbd2e">69 tokens</tspan><tspan fill="#8b949e"> · </tspan><tspan fill="#d2a8ff">mixed</tspan><tspan fill="#8b949e"> · </tspan><tspan fill="#7ee787">chunklet Guide › Usage</tspan>
+    <tspan x="22" y="288" fill="#e6edf3">## Usage</tspan>
+    <tspan x="22" y="308" fill="#e6edf3">Pipe markdown in and get JSON chunks out.</tspan>
+    <tspan x="22" y="332" fill="#79c0ff">```js</tspan>
+    <tspan x="22" y="352" fill="#a5d6ff">import { chunk } from 'chunklet';</tspan>
+    <tspan x="22" y="372" fill="#a5d6ff">const chunks = chunk(text, { maxTokens: 400 });</tspan>
+    <tspan x="22" y="392" fill="#79c0ff">```</tspan><tspan fill="#484f58">  ← code block kept intact</tspan>
+
+    <tspan x="22" y="436" fill="#58a6ff">chunklet: 3 chunks · 120 tokens total · avg 40 · max 69</tspan>
+  </text>
+
+  <rect x="1" y="1" width="758" height="498" rx="12" fill="none" stroke="#30363d" stroke-width="1"/>
+</svg>
